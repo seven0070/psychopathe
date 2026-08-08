@@ -14,6 +14,7 @@ psychopathe/
 ├── README.md                        # Overview and repository usage guide
 ├── config/
 │   └── company_manifest.json        # Machine-readable JSON manifest
+├── research_intelligence/           # Selection layer: decides what research to perform
 ├── departments/
 │   ├── 01_ai_research/              # New architectures, LLMs, Multimodal, AI agents, Training
 │   ├── 02_computer_systems/         # New OS, AI-native compute, Memory, Distributed, Software
@@ -29,10 +30,20 @@ psychopathe/
 ## Quick Start
 
 1. Read `COMPANY.md` to understand the division mission and philosophy.
-2. Review the department charters under `departments/` to see each team's mandate.
-3. Browse `AGENTS.md` and the `employees/` profiles for the available agent units and
+2. Read `research_intelligence/` to understand the selection layer that decides what
+   research gets performed.
+3. Review the department charters under `departments/` to see each team's mandate.
+4. Browse `AGENTS.md` and the `employees/` profiles for the available agent units and
    researchers.
-4. Check `PROJECT.md` for the current strategic roadmap.
+5. Check `PROJECT.md` for the current strategic roadmap.
+
+## Research Intelligence — The Selection Layer
+
+Research Intelligence is the seventh layer, sitting above the departments. Its job is
+not to perform research but to determine **what research should be performed** through
+three pillars — **Opportunity**, **Priorities**, and **Strategy**. Results flow back into
+the selection layer each cycle, making Psychopathe a **closed-loop research organization**
+rather than a collection of interesting technologies.
 
 ## Featured Units & Special Personnel
 

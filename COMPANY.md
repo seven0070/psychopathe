@@ -28,7 +28,24 @@ Our philosophy rests on a few convictions that guide every project:
 
 ## Division Design
 
-The division is organized into six departments, each with a distinct charter:
+The division is organized as a two-tier structure: a **selection layer** that decides
+what research to pursue, and six **execution departments** that carry it out.
+
+### Layer 0 — Research Intelligence (The Selection Layer)
+
+- **Charter:** `research_intelligence/`
+- **Role:** Determines **what research should be performed**. It does not perform the
+  research itself; it evaluates opportunity, sets priorities, and steers strategy.
+- **Pillars:** Opportunity · Priorities · Strategy
+- **Why it exists:** Without a selection mechanism, Psychopathe becomes a collection of
+  interesting technologies instead of an invention machine. Every department starting at
+  once produces a decay funnel of 100 ideas → 50 prototypes → 20 unfinished
+  repositories → 5 benchmarks → 0 major breakthroughs. Research Intelligence breaks that
+  funnel by deciding what deserves effort before effort is spent.
+
+### Layer 1 — Execution Departments
+
+The six departments, each with a distinct charter:
 
 1. **AI Research** (`departments/01_ai_research/`) — New architectures, LLMs, multimodal
    systems, AI agents, and training methodology.
@@ -52,3 +69,36 @@ key focus areas, and standing initiatives.
 
 For the machine-readable description of the division, see
 `config/company_manifest.json`.
+
+## Closed-Loop Research Model
+
+The division runs as a closed loop rather than a one-shot portfolio:
+
+```
+RESEARCH INTELLIGENCE
+       │
+  Opportunity · Priorities · Strategy
+       │
+       ▼
+   Departments
+       │
+     Agents
+       │
+  Experiments
+       │
+    Results
+       │
+       ▼
+Research Intelligence  ──► next cycle
+```
+
+Research Intelligence sets the agenda, the departments and agents execute, and results
+flow back into the selection layer to redirect the next cycle.
+
+## Ultimate Ambition
+
+If developed far enough, Psychopathe becomes an AI-native R&D organization capable of
+autonomously identifying technological problems, generating alternative approaches,
+designing experiments, building prototypes, evaluating results, retaining institutional
+knowledge, and continuously redirecting its research toward promising opportunities.
+That is considerably more ambitious than "a company that uses AI agents."

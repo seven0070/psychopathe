@@ -1,8 +1,18 @@
 {
   "division": "Psychopathe",
   "sector": "Advanced Technology & Research",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "model": "closed-loop",
   "mission": "Push the boundaries of what is technically possible across new architectures, AI-native systems, generative AI, and fundamental research.",
+  "research_intelligence": {
+    "id": "00",
+    "name": "Research Intelligence",
+    "path": "research_intelligence",
+    "role": "Determines what research should be performed — the selection layer above the departments",
+    "pillars": ["Opportunity", "Priorities", "Strategy"],
+    "closed_loop": true,
+    "reason": "Prevents the division from decaying into a collection of interesting technologies instead of an invention machine."
+  },
   "departments": [
     {
       "id": "01",
