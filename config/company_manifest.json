@@ -1,0 +1,72 @@
+{
+  "division": "Psychopathe",
+  "sector": "Advanced Technology & Research",
+  "version": "1.0.0",
+  "mission": "Push the boundaries of what is technically possible across new architectures, AI-native systems, generative AI, and fundamental research.",
+  "departments": [
+    {
+      "id": "01",
+      "name": "AI Research",
+      "path": "departments/01_ai_research",
+      "focus": ["new architectures", "LLMs", "multimodal systems", "AI agents", "training"]
+    },
+    {
+      "id": "02",
+      "name": "Computer Systems",
+      "path": "departments/02_computer_systems",
+      "focus": ["new OS", "AI-native compute", "memory", "distributed systems", "software"]
+    },
+    {
+      "id": "03",
+      "name": "Hardware & Computing",
+      "path": "departments/03_hardware_and_computing",
+      "focus": ["AI accelerators", "custom chips", "edge devices", "robotics hardware"]
+    },
+    {
+      "id": "04",
+      "name": "Generative AI",
+      "path": "departments/04_generative_ai",
+      "focus": ["image", "video", "3D", "audio/voice", "simulation"]
+    },
+    {
+      "id": "05",
+      "name": "AI Infrastructure",
+      "path": "departments/05_ai_infrastructure",
+      "focus": ["model serving", "inference", "data infrastructure", "orchestration", "developer tools"]
+    },
+    {
+      "id": "06",
+      "name": "Research & Future Tech",
+      "path": "departments/06_research_and_future_tech",
+      "focus": ["experimental tech", "new algorithms", "HCI", "robotics", "fundamental research"]
+    }
+  ],
+  "personnel": [
+    {
+      "id": "agent-zero",
+      "name": "Agent Zero",
+      "role": "Central Organic Execution Unit",
+      "profile": "employees/agent_zero.md",
+      "source": "https://github.com/agent0ai/agent-zero.git",
+      "capabilities": [
+        "OS terminal control",
+        "dynamic tool creation",
+        "sub-agent spawning",
+        "persistent learning loops"
+      ]
+    },
+    {
+      "id": "wild-card-innovator",
+      "name": "Lateral Paradigm Specialist",
+      "alias": "The Wild Card Innovator",
+      "role": "Out-of-the-Box Thinker",
+      "profile": "employees/wild_card_innovator.md",
+      "capabilities": [
+        "constraint re-framing",
+        "cross-departmental strategy",
+        "technical deadlock resolution",
+        "innovation"
+      ]
+    }
+  ]
+}
