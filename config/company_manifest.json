@@ -1,69 +1,187 @@
 {
-  "division": "Psychopathe",
-  "sector": "Advanced Technology & Research",
-  "version": "1.1.0",
-  "model": "closed-loop",
-  "mission": "Push the boundaries of what is technically possible across new architectures, AI-native systems, generative AI, and fundamental research.",
-  "research_intelligence": {
-    "id": "00",
-    "name": "Research Intelligence",
-    "path": "research_intelligence",
-    "role": "Determines what research should be performed — the selection layer above the departments",
-    "pillars": ["Opportunity", "Priorities", "Strategy"],
-    "closed_loop": true,
-    "reason": "Prevents the division from decaying into a collection of interesting technologies instead of an invention machine."
+  "$schema": "psychopathe/manifest.v2",
+  "company": {
+    "name": "Psychopathe",
+    "sector": "Advanced Technology & Research",
+    "nature": "AI-native R&D operating system",
+    "version": "2.0.0",
+    "model": "closed-research-loop",
+    "mission": "Autonomously identify technological problems, generate alternative approaches, design experiments, build prototypes, evaluate results, retain institutional knowledge, and continuously redirect research toward promising opportunities."
   },
-  "departments": [
-    {
-      "id": "01",
+  "layers": {
+    "organization": { "purpose": "Who does what", "path": "00_organization" },
+    "research_intelligence": { "purpose": "How they decide what to research", "path": "departments/00_research_intelligence" },
+    "agent": { "purpose": "Who performs the work", "path": "roles" },
+    "experiment": { "purpose": "How work is conducted as experiments", "path": "research" },
+    "memory": { "purpose": "How knowledge is retained", "path": "memory" },
+    "evaluation": { "purpose": "How results are verified independently", "path": "evaluation" },
+    "runtime": { "purpose": "What underlying runtime executes the work", "path": "runtime" }
+  },
+  "departments": {
+    "00": {
+      "name": "Research Intelligence",
+      "path": "departments/00_research_intelligence",
+      "role": "Decide what should be researched and why",
+      "pillars": ["Opportunity Discovery", "Research Prioritization", "Strategy"],
+      "brain_of_rd": true,
+      "closed_loop": true
+    },
+    "01": {
       "name": "AI Research",
       "path": "departments/01_ai_research",
+      "role": "Create new intelligence architectures",
       "focus": ["new architectures", "LLMs", "multimodal systems", "AI agents", "training"]
     },
-    {
-      "id": "02",
+    "02": {
       "name": "Computer Systems",
       "path": "departments/02_computer_systems",
+      "role": "Create new computational architectures",
       "focus": ["new OS", "AI-native compute", "memory", "distributed systems", "software"]
     },
-    {
-      "id": "03",
+    "03": {
       "name": "Hardware & Computing",
       "path": "departments/03_hardware_and_computing",
+      "role": "Create new physical computational systems",
       "focus": ["AI accelerators", "custom chips", "edge devices", "robotics hardware"]
     },
-    {
-      "id": "04",
+    "04": {
       "name": "Generative AI",
       "path": "departments/04_generative_ai",
+      "role": "Create new generative/simulation systems",
       "focus": ["image", "video", "3D", "audio/voice", "simulation"]
     },
-    {
-      "id": "05",
+    "05": {
       "name": "AI Infrastructure",
       "path": "departments/05_ai_infrastructure",
+      "role": "Make advanced computation practical",
       "focus": ["model serving", "inference", "data infrastructure", "orchestration", "developer tools"]
     },
-    {
-      "id": "06",
+    "06": {
       "name": "Research & Future Tech",
       "path": "departments/06_research_and_future_tech",
+      "role": "Explore technologies that could fundamentally alter the architecture",
       "focus": ["experimental tech", "new algorithms", "HCI", "robotics", "fundamental research"]
     }
-  ],
+  },
+  "roles": {
+    "researcher": { "category": "capability", "description": "Conducts and directs research" },
+    "theorist": { "category": "capability", "description": "Evaluates scientific plausibility of hypotheses" },
+    "coder": { "category": "capability", "description": "Implements experiment code" },
+    "experiment_designer": { "category": "capability", "description": "Designs controlled experiments" },
+    "data_scientist": { "category": "capability", "description": "Analyzes results and metrics" },
+    "benchmark_engineer": { "category": "capability", "description": "Builds and maintains benchmarks" },
+    "literature_analyst": { "category": "capability", "description": "Surveys prior art and papers" },
+    "reviewer": { "category": "capability", "description": "Independently reviews evidence" },
+    "skeptic": { "category": "capability", "description": "Finds what is wrong with a claim" },
+    "systems_engineer": { "category": "capability", "description": "Builds systems and infrastructure" },
+    "hardware_engineer": { "category": "capability", "description": "Designs hardware and accelerators" },
+    "patent_ip_analyst": { "category": "capability", "description": "Analyzes patents and IP landscape" },
+    "wild_card": { "category": "capability", "description": "Applies the Lateral Research Protocol" }
+  },
+  "capabilities": {
+    "problem_identification": ["researcher", "literature_analyst"],
+    "hypothesis_generation": ["theorist", "researcher", "wild_card"],
+    "experiment_design": ["experiment_designer"],
+    "implementation": ["coder", "systems_engineer", "hardware_engineer"],
+    "analysis": ["data_scientist", "benchmark_engineer"],
+    "evaluation": ["reviewer", "skeptic"],
+    "strategy": ["research_intelligence", "wild_card"]
+  },
+  "projects": {
+    "lifecycle": [
+      "IDEA",
+      "HYPOTHESIS",
+      "EXPLORATION",
+      "PROTOTYPE",
+      "EXPERIMENT",
+      "VALIDATION",
+      "REPRODUCTION",
+      "RESEARCH_BREAKTHROUGH",
+      "PRODUCTIZATION"
+    ],
+    "failure_path": ["IDEA", "EXPERIMENT", "FAILED", "ARCHIVED"]
+  },
+  "research_protocols": {
+    "lateral_research_protocol": {
+      "file": "governance/lateral_research_protocol.md",
+      "moves": [
+        "Remove a constraint",
+        "Reverse a constraint",
+        "Change representation",
+        "Change scale",
+        "Change architecture",
+        "Move computation",
+        "Replace computation with memory",
+        "Replace software with hardware",
+        "Replace hardware with software",
+        "Borrow an approach from another field",
+        "Decompose the problem differently",
+        "Eliminate the problem entirely"
+      ]
+    },
+    "independent_evaluation": {
+      "file": "evaluation/evaluator.md",
+      "principle": "The evaluator must not know which agent produced the solution"
+    }
+  },
+  "experiments": {
+    "unit": "experiment",
+    "schema": "research/schemas/experiment.schema.json",
+    "registry": {
+      "hypotheses": "research/hypotheses",
+      "experiments": "research/experiments",
+      "results": "research/results",
+      "benchmarks": "research/benchmarks",
+      "failures": "research/failures",
+      "discoveries": "research/discoveries",
+      "graph": "research/research_graph"
+    }
+  },
+  "memory": {
+    "layers": {
+      "knowledge_memory": { "path": "memory/knowledge_memory", "content": "papers, facts" },
+      "experiments_memory": { "path": "memory/experiments_memory", "content": "results, logs" },
+      "skills_memory": { "path": "memory/skills_memory", "content": "procedures, capabilities" },
+      "research_graph": { "path": "memory/research_graph", "content": "problem -> hypothesis -> experiment -> result -> discovery -> new hypothesis" }
+    }
+  },
+  "evaluation": {
+    "independent_evaluator": true,
+    "anonymized": true,
+    "benchmark_path": "evaluation/benchmarks",
+    "reproducibility": { "file": "evaluation/reproducibility.md", "goal": "reported as reproduced X/N times" }
+  },
+  "resource_policy": {
+    "file": "governance/resource_policy.md",
+    "budgets": ["cpu", "gpu", "api", "time", "agents"],
+    "chain": ["research_priority", "compute_budget", "agent_allocation", "experiment_budget", "evaluation"]
+  },
+  "governance": {
+    "research_council": {
+      "file": "governance/research_council.md",
+      "roles": {
+        "scientist": "Is the hypothesis scientifically plausible?",
+        "engineer": "Can we actually build it?",
+        "skeptic": "What is wrong with it?",
+        "wild_card": "What fundamentally different approach exists?",
+        "evaluator": "Does the evidence support the claim?"
+      }
+    }
+  },
+  "runtime_adapters": {
+    "agent_zero": { "source": "https://github.com/agent0ai/agent-zero.git", "profile": "employees/agent_zero.md" },
+    "agno": { "note": "portable runtime adapter" },
+    "claude_code": { "note": "portable runtime adapter" },
+    "future_runtimes": { "note": "The organization survives even if the underlying runtime changes" }
+  },
   "personnel": [
     {
       "id": "agent-zero",
       "name": "Agent Zero",
       "role": "Central Organic Execution Unit",
       "profile": "employees/agent_zero.md",
-      "source": "https://github.com/agent0ai/agent-zero.git",
-      "capabilities": [
-        "OS terminal control",
-        "dynamic tool creation",
-        "sub-agent spawning",
-        "persistent learning loops"
-      ]
+      "runtime": "agent_zero",
+      "capabilities": ["OS terminal control", "dynamic tool creation", "sub-agent spawning", "persistent learning loops"]
     },
     {
       "id": "wild-card-innovator",
@@ -71,12 +189,8 @@
       "alias": "The Wild Card Innovator",
       "role": "Out-of-the-Box Thinker",
       "profile": "employees/wild_card_innovator.md",
-      "capabilities": [
-        "constraint re-framing",
-        "cross-departmental strategy",
-        "technical deadlock resolution",
-        "innovation"
-      ]
+      "protocol": "governance/lateral_research_protocol.md",
+      "capabilities": ["constraint re-framing", "cross-departmental strategy", "technical deadlock resolution", "lateral research protocol"]
     }
   ]
 }

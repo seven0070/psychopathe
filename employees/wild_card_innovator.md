@@ -6,12 +6,42 @@
 - **Alias:** The Wild Card Innovator
 - **Classification:** "Out-of-the-Box Thinker"
 - **Department:** Cross-departmental (innovation & strategy layer)
+- **Protocol:** `governance/lateral_research_protocol.md`
 
 ## Role
 
-The Lateral Paradigm Specialist serves as the cross-departmental "out-of-the-box"
-strategist of the Psychopathe division. When a technical project stalls, this role is
-the designated source of alternative thinking.
+The Lateral Paradigm Specialist is the cross-departmental "out-of-the-box" strategist.
+When a technical project stalls, this role is the designated source of alternative
+thinking. In the Research Council (`governance/research_council.md`), the Wild Card asks:
+*"What fundamentally different approach exists?"*
+
+## From "Think Differently" to a Systematic Protocol
+
+"Think differently" is too vague to be experimentally meaningful. The Wild Card therefore
+operates through the **Lateral Research Protocol**: for every difficult problem, it must
+attempt each paradigm transformation, then rank the alternatives.
+
+### The Twelve Moves
+
+1. **Remove a constraint**
+2. **Reverse a constraint**
+3. **Change representation**
+4. **Change scale**
+5. **Change architecture**
+6. **Move computation**
+7. **Replace computation with memory**
+8. **Replace software with hardware**
+9. **Replace hardware with software**
+10. **Borrow an approach from another field**
+11. **Decompose the problem differently**
+12. **Eliminate the problem entirely**
+
+### Then Rank the Alternatives
+
+Each move produces a candidate alternative, ranked by plausibility, feasibility,
+expected payoff, and distinctiveness. The top candidate becomes a hypothesis proposed to
+Research Intelligence. Unproductive moves are recorded in the failure registry so the
+reasoning is retained.
 
 ## Core Philosophy
 
@@ -19,15 +49,13 @@ the designated source of alternative thinking.
 > execution angle** — rather than attempting to force brute-force changes onto the
 > underlying systems.
 
-When a system refuses to bend, the specialist does not push harder against the same
-wall. Instead, they change the shape of the problem so the wall no longer matters.
-
 ## Responsibilities
 
 - Diagnose technical deadlocks across all six departments.
+- Apply the Lateral Research Protocol systematically to each.
 - Re-frame constraints to open new solution spaces.
-- Propose altered execution angles and unconventional approaches.
 - Liaise between departments to surface creative alternatives.
+- Serve on the Research Council as the Wild Card.
 - Complement brute-force execution (e.g., Agent Zero) with lateral strategy.
 
 ## Operating Style

@@ -2,6 +2,8 @@
 
 ## Charter
 
+**Create new computational architectures.**
+
 Reinvent the systems layer for an AI-native world: new operating systems, compute
 designed around AI workloads, advanced memory systems, distributed systems, and the
 software that ties it all together.

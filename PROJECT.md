@@ -1,49 +1,92 @@
 # PROJECT.md — Strategic Project Roadmap
 
 This file tracks strategic projects and initiatives across the Psychopathe division.
-Each project is linked to a sponsoring department and, where relevant, to specific
-agent units or researchers.
+Projects live inside **research programs** (`programs/`) and are executed as structured
+**experiments** (`research/`). Research Intelligence decides what gets funded.
 
 ## Research Selection Mechanism
 
-Not every idea becomes a project. **Research Intelligence** (`research_intelligence/`)
-acts as the gate between raw ideas and funded effort. Without this gate, the pipeline
-decays: 100 ideas → 50 prototypes → 20 unfinished repositories → 5 benchmarks → 0 major
-breakthroughs.
+Not every idea becomes a project. Research Intelligence
+(`departments/00_research_intelligence/`) gates ideas through:
 
-Candidate work flows through three gates before becoming an Active Project:
-
-1. **Opportunity** — Is the problem worth solving, and is the approach novel?
-2. **Priorities** — Does this outrank competing initiatives on expected impact and cost?
-3. **Strategy** — Does it advance the research agenda in the intended direction?
-
-Approved projects are spun up under a sponsoring department and tracked below. Results
-are returned to Research Intelligence each cycle so the agenda can be re-aimed.
+1. **Opportunity Discovery** — Is the problem worth solving, is the approach novel?
+2. **Research Prioritization** — Does it outrank competing initiatives?
+3. **Strategy** — Does it advance the research agenda?
 
 ## Project Lifecycle
 
-- **Idea** — Concept proposed; viability under evaluation.
-- **Scoping** — Architecture and constraints defined; owners assigned.
-- **Active** — In active development or research.
-- **Paused** — Temporarily shelved.
-- **Complete** — Delivered or findings published.
+Every research project moves through states automatically:
+
+```
+IDEA
+ ↓
+HYPOTHESIS
+ ↓
+EXPLORATION
+ ↓
+PROTOTYPE
+ ↓
+EXPERIMENT
+ ↓
+VALIDATION
+ ↓
+REPRODUCTION
+ ↓
+RESEARCH BREAKTHROUGH
+ ↓
+PRODUCTIZATION
+```
+
+And a failure path:
+
+```
+IDEA
+ ↓
+EXPERIMENT
+ ↓
+FAILED
+ ↓
+ARCHIVED
+```
+
+Failed projects are archived with structured failure records
+(`research/failures/`) so the knowledge is retained.
+
+## Programs
+
+Projects belong to research programs created by Research Intelligence
+(`programs/README.md`). Example:
+
+```
+PROGRAM: Post-Transformer Intelligence
+Projects:
+├── SSM reasoning
+├── recurrent memory
+├── neural memory
+├── hybrid architectures
+└── inference experiments
+```
 
 ## Active Projects
 
-> Placeholder for the current strategic roadmap. Populate as projects are spun up.
-> Each entry should include: owner department, lead agent/researcher, status, and
-> next milestone.
+> Placeholder for the current strategic roadmap. Populate as programs and projects are
+> spun up by Research Intelligence. Each entry should include: program, sponsoring
+> department, required capabilities, status (per the lifecycle above), and next
+> milestone.
 
-## Initiative Tracking
+## Resource Budgets
 
-Departments maintain their own standing initiatives inside their charters
-(`departments/0X_*/`). Cross-departmental efforts are tracked here.
+Each active project receives explicit budgets (CPU, GPU, API, time, agents) per
+`governance/resource_policy.md`, allocated by research priority.
 
 ## Contributing
 
-When starting a new strategic project:
+When a project is approved by Research Intelligence:
 
-1. Create an entry in this file with owner and status.
-2. Open a project brief in the sponsoring department.
-3. Assign leads from the roster in `AGENTS.md`.
-4. Keep the status field current as the project advances.
+1. Assign it to a research program in `programs/`.
+2. Record its lifecycle status in this file.
+3. Specify required capabilities; the Agent Layer composes a team (`roles/`).
+4. Register the hypothesis and experiments under `research/`.
+5. Route results through independent evaluation (`evaluation/`) and into research memory
+   (`memory/`).
+6. Keep the status field current as the project advances through its lifecycle.

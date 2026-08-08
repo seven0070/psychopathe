@@ -2,6 +2,8 @@
 
 ## Charter
 
+**Create new physical computational systems.**
+
 Design the physical substrate that intelligence runs on: AI accelerators, custom
 silicon, edge devices, and robotics hardware.
 

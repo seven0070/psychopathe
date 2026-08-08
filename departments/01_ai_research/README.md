@@ -2,6 +2,8 @@
 
 ## Charter
 
+**Create new intelligence architectures.**
+
 Own the frontier of artificial intelligence research: designing new model
 architectures, advancing large language models, building multimodal systems, developing
 autonomous agents, and pushing training methodology forward.

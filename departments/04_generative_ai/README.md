@@ -2,6 +2,8 @@
 
 ## Charter
 
+**Create new generative/simulation systems.**
+
 Build the generative systems that create new content across every medium: image,
 video, 3D, audio/voice, and simulation.
 

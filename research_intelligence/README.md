@@ -1,32 +1,30 @@
 # Research Intelligence — The Selection Layer
 
+> **Canonical home:** `departments/00_research_intelligence/`
+> The Research Intelligence layer now lives as Department 00 (the brain of the R&D
+> organization). This document is kept as the architectural overview.
+
 ## What This Is
 
-Research Intelligence is the **seventh layer** of the Psychopathe division — the one
-that sits *above* the departments.
+Research Intelligence is the layer of the Psychopathe division that sits **above** the
+departments.
 
-Its job is **not** to perform research. Its job is to determine **what research
-should be performed**.
-
-Where the six departments own execution (architectures, systems, hardware,
-generative AI, infrastructure, and future tech), Research Intelligence owns the
-research agenda itself.
+Its job is **not** to perform research. Its job is to determine **what research should
+be performed** — and why.
 
 ## The Three Pillars
 
-- **Opportunity** — Detect and evaluate technological problems worth solving, and
-  surface alternative approaches to them.
+- **Opportunity** — Detect and evaluate technological problems worth solving, and surface
+  alternative approaches.
 - **Priorities** — Rank candidate initiatives against expected impact, cost, and
   readiness, and allocate effort where it matters most.
-- **Strategy** — Set the direction of the research agenda, balancing exploration
-  across departments against focused commitment on the most promising lines.
+- **Strategy** — Set the direction of the research agenda, balancing exploration across
+  departments against focused commitment on the most promising lines.
 
 ## Why It Exists — The Research Selection Mechanism
 
-Without a selection mechanism, Psychopathe risks becoming a **collection of
-interesting technologies instead of an invention machine**.
-
-If every department starts simultaneously, effort decays through the classic funnel:
+Without a selection mechanism, Psychopathe risks becoming a **collection of interesting
+technologies instead of an invention machine**:
 
 ```
 100 ideas
@@ -40,9 +38,8 @@ If every department starts simultaneously, effort decays through the classic fun
 0 major breakthroughs
 ```
 
-Research Intelligence exists to break that funnel. It gates what deserves effort
-*before* effort is spent, so the pipeline is fed fewer, higher-quality bets rather
-than a broad spray of under-resourced experiments.
+Research Intelligence breaks that funnel by gating what deserves effort *before* effort
+is spent.
 
 ## Closed-Loop Operation
 
@@ -52,7 +49,7 @@ RESEARCH INTELLIGENCE
   Opportunity · Priorities · Strategy
        │
        ▼
-   Departments
+   Research Programs
        │
      Agents
        │
@@ -61,29 +58,15 @@ RESEARCH INTELLIGENCE
     Results
        │
        ▼
-Research Intelligence
-       │
-       └──► next cycle
+Research Intelligence  ──► next cycle
 ```
 
-Results flow back up into Research Intelligence, which uses them to redirect the next
-cycle. That turns the division into a **closed-loop research organization** — one that
-learns from its own output and continuously re-aims — rather than a one-shot portfolio
-of projects.
+Results, failures, and discoveries flow back into Research Intelligence, which uses them
+to redirect the next cycle — forming a **closed-loop research organization**.
 
-## The Ultimate Version
+## Responsibilities (from Department 00)
 
-If developed far enough, Psychopathe becomes:
-
-> **An AI-native R&D organization capable of autonomously identifying technological
-> problems, generating alternative approaches, designing experiments, building
-> prototypes, evaluating results, retaining institutional knowledge, and
-> continuously redirecting its research toward promising opportunities.**
-
-That is considerably more ambitious than "a company that uses AI agents." Research
-Intelligence is the layer that moves Psychopathe toward that ambition.
-
-## Standing Initiatives
-
-> Placeholder. List the active selection cycle, the current opportunity funnel, and
-> its top priorities here.
+Identify important problems · identify technological opportunities · prioritize research
+· detect duplicated work · connect discoveries between departments · kill low-value
+projects · allocate agents and compute · identify promising experiments · create research
+programs.

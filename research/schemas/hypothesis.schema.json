@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "psychopathe/hypothesis.schema.json",
+  "title": "Hypothesis",
+  "description": "A falsifiable statement to be tested by an experiment.",
+  "type": "object",
+  "required": ["id", "statement", "problem", "reasoning"],
+  "properties": {
+    "id": { "type": "string", "description": "Unique id, e.g. HYP-0001" },
+    "program": { "type": "string", "description": "Research program this hypothesis belongs to" },
+    "statement": { "type": "string", "description": "Falsifiable claim" },
+    "problem": { "type": "string", "description": "The problem the hypothesis addresses" },
+    "origin": { "type": "string", "description": "Where the hypothesis came from (discovery, literature, council, lateral protocol)" },
+    "reasoning": { "type": "string", "description": "Why this hypothesis is believed plausible" },
+    "alternatives": { "type": "array", "items": { "type": "string" }, "description": "Alternative hypotheses that were considered" },
+    "successor_of": { "type": "string", "description": "Id of the hypothesis/result that generated this one (research graph edge)" },
+    "predictions": { "type": "array", "items": { "type": "string" }, "description": "Testable predictions that would falsify/support the claim" },
+    "created_at": { "type": "string", "format": "date-time" },
+    "status": { "enum": ["proposed", "active", "tested", "supported", "rejected", "archived"] }
+  }
+}

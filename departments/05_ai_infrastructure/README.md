@@ -2,6 +2,8 @@
 
 ## Charter
 
+**Make advanced computation practical.**
+
 Operate the infrastructure that makes models practical in production: serving,
 inference, data infrastructure, orchestration, and developer tools.
 

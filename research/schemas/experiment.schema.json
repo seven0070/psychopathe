@@ -1,0 +1,40 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "psychopathe/experiment.schema.json",
+  "title": "Experiment",
+  "description": "Structured record of a single experiment. The unit of work is an experiment, not a task.",
+  "type": "object",
+  "required": ["id", "experiment", "hypothesis", "approach", "baseline"],
+  "properties": {
+    "id": { "type": "string", "description": "Unique id, e.g. EXP-0001" },
+    "experiment": { "type": "string", "description": "Short human-readable name" },
+    "hypothesis": {
+      "type": "object",
+      "required": ["statement"],
+      "properties": {
+        "statement": { "type": "string" },
+        "id": { "type": "string" }
+      }
+    },
+    "problem": { "type": "string", "description": "The problem under investigation" },
+    "approach": { "type": "string", "description": "How the experiment tests the hypothesis" },
+    "baseline": { "type": "string", "description": "Baseline against which results are compared" },
+    "variables": { "type": "object", "description": "Controlled variables, independent and dependent" },
+    "expected_result": { "type": "string", "description": "What a supporting or falsifying outcome looks like" },
+    "actual_result": { "type": "string", "description": "What actually happened" },
+    "metrics": { "type": "object", "description": "Measured metrics and values" },
+    "conclusion": { "type": "string", "description": "Interpretation of the result" },
+    "failure_reason": { "type": "string", "description": "If it failed, why (governed by failure schema)" },
+    "next_experiment": { "type": "string", "description": "Id of the follow-up experiment" },
+    "status": { "enum": ["planned", "running", "completed", "failed", "archived"] },
+    "reproducibility": {
+      "type": "object",
+      "description": "Record of reproduction attempts",
+      "properties": {
+        "attempts": { "type": "integer" },
+        "successes": { "type": "integer" },
+        "note": { "type": "string" }
+      }
+    }
+  }
+}

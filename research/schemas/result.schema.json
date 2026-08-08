@@ -1,0 +1,31 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "psychopathe/result.schema.json",
+  "title": "Result",
+  "description": "An evaluated outcome of an experiment, optionally linked to a reproduction record.",
+  "type": "object",
+  "required": ["id", "experiment_id", "evidence", "evaluation"],
+  "properties": {
+    "id": { "type": "string", "description": "Unique id, e.g. RES-0001" },
+    "experiment_id": { "type": "string", "description": "The experiment that produced this result" },
+    "summary": { "type": "string", "description": "One-paragraph summary of the outcome" },
+    "evidence": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Independent evidence supporting the claim (benchmarks, logs, metrics)"
+    },
+    "evaluation": { "type": "string", "description": "Independent evaluator's assessment" },
+    "supported": { "type": "boolean", "description": "Does the evidence support the hypothesis?" },
+    "reproducibility": {
+      "type": "object",
+      "properties": {
+        "attempts": { "type": "integer" },
+        "successes": { "type": "integer" },
+        "rate": { "type": "number", "description": "e.g. 0.7 for 'reproduced 7/10 times'" }
+      }
+    },
+    "discovery_id": { "type": "string", "description": "Link to a discovery record if this is a breakthrough" },
+    "created_at": { "type": "string", "format": "date-time" },
+    "status": { "enum": ["draft", "evaluated", "reproduced", "promoted", "archived"] }
+  }
+}

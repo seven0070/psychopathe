@@ -2,6 +2,8 @@
 
 ## Charter
 
+**Explore technologies that could fundamentally alter the architecture.**
+
 Explore the bleeding edge where certainty ends: experimental technology, new
 algorithms, human-computer interaction, robotics, and fundamental research.
 

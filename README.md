@@ -1,63 +1,117 @@
-# Psychopathe — Advanced Technology & Research
+# Psychopathe — An AI-Native R&D Operating System
 
-Psychopathe is an advanced technology and research division structured around
-specialized departments, each with its own charter, plus a master roster of agent
-units and specialized researchers.
+Psychopathe is an AI-native R&D operating system: a closed-loop research organization
+that autonomously identifies problems, generates hypotheses, designs and runs
+experiments, independently evaluates and reproduces results, retains institutional
+knowledge in a research memory, and continuously redirects its research toward
+promising opportunities. The unit of work is the **experiment**, not the task, and the
+whole system is defined by a portable manifest so it survives runtime changes.
 
 ## Repository Structure
 
 ```
 psychopathe/
-├── COMPANY.md                       # Mission, core philosophy, and division design
-├── AGENTS.md                        # Master roster of agent units & specialized researchers
-├── PROJECT.md                       # Strategic project roadmap and initiative tracking
-├── README.md                        # Overview and repository usage guide
+├── ARCHITECTURE.md                  # The layered R&D operating system
+├── COMPANY.md                       # Mission, philosophy, and division design
+├── AGENTS.md                        # Master roster & capability-based roles
+├── PROJECT.md                       # Project lifecycle and initiative tracking
+├── README.md                        # Overview and usage guide
 ├── config/
-│   └── company_manifest.json        # Machine-readable JSON manifest
-├── research_intelligence/           # Selection layer: decides what research to perform
+│   └── company_manifest.json        # Portable manifest of the whole system
 ├── departments/
-│   ├── 01_ai_research/              # New architectures, LLMs, Multimodal, AI agents, Training
-│   ├── 02_computer_systems/         # New OS, AI-native compute, Memory, Distributed, Software
-│   ├── 03_hardware_and_computing/   # AI accelerators, Custom chips, Edge devices, Robotics HW
-│   ├── 04_generative_ai/            # Image, Video, 3D, Audio/voice, Simulation
-│   ├── 05_ai_infrastructure/        # Model serving, Inference, Data infra, Orchestration, Dev tools
-│   └── 06_research_and_future_tech/ # Experimental tech, New algorithms, HCI, Robotics, Fundamental research
+│   ├── 00_research_intelligence/    # THE BRAIN — decides what to research
+│   ├── 01_ai_research/              # Create new intelligence architectures
+│   ├── 02_computer_systems/         # Create new computational architectures
+│   ├── 03_hardware_and_computing/   # Create new physical computational systems
+│   ├── 04_generative_ai/            # Create new generative/simulation systems
+│   ├── 05_ai_infrastructure/        # Make advanced computation practical
+│   └── 06_research_and_future_tech/ # Explore technologies that alter the architecture
+├── research/                        # THE EXPERIMENT ENGINE
+│   ├── hypotheses/
+│   ├── experiments/
+│   ├── results/
+│   ├── benchmarks/
+│   ├── failures/                    # First-class failure knowledge
+│   ├── discoveries/
+│   ├── research_graph/
+│   └── schemas/                     # hypothesis/experiment/result/failure schemas
+├── memory/                          # RESEARCH MEMORY (knowledge/experiments/skills/graph)
+├── evaluation/                      # Independent, anonymized evaluation + reproducibility
+├── governance/                      # Research Council, Lateral Protocol, resource policy
+├── programs/                        # Strategic research programs
+├── roles/                           # Capability-based agent roles
+├── runtime/                         # Interchangeable runtimes (Agent Zero, Agno, Claude, ...)
 └── employees/
-    ├── agent_zero.md                # Integration profile for Agent Zero
-    └── wild_card_innovator.md       # Profile for the Lateral Paradigm Specialist
+    ├── agent_zero.md                # Agent Zero integration profile
+    └── wild_card_innovator.md       # Lateral Paradigm Specialist profile
+```
+
+## The Core Idea
+
+Psychopathe evolves from an "AI agent company framework" into an **AI-native R&D
+operating system**. The key change is not "add more agents" — it is building the
+**scientific loop around the agents**. Once that loop exists, Agent Zero becomes
+interchangeable infrastructure, while Psychopathe itself becomes the research system.
+
+```
+PSYCHOPATHE
+     │
+Research Intelligence ── Opportunity · Prioritization · Strategy
+     │
+Research Programs
+     │
+Agent Organization (capability-based teams)
+     │
+Experiments
+     │
+Independent Evaluation
+     │
+Research Memory (knowledge · experiments · skills · graph)
+     │
+New hypotheses ──► Research Intelligence   (closed loop)
 ```
 
 ## Quick Start
 
-1. Read `COMPANY.md` to understand the division mission and philosophy.
-2. Read `research_intelligence/` to understand the selection layer that decides what
-   research gets performed.
-3. Review the department charters under `departments/` to see each team's mandate.
-4. Browse `AGENTS.md` and the `employees/` profiles for the available agent units and
-   researchers.
-5. Check `PROJECT.md` for the current strategic roadmap.
+1. Read `ARCHITECTURE.md` to understand the layered system.
+2. Read `COMPANY.md` for mission, philosophy, and division design.
+3. Read `departments/00_research_intelligence/` to understand the brain of the R&D
+   organization.
+4. Review the research schemas under `research/schemas/` and the Experiment Engine
+   under `research/`.
+5. Review `governance/` (Research Council, Lateral Research Protocol, resource policy),
+   `memory/`, and `evaluation/`.
+6. Browse `roles/` and `employees/` for the agent roster, and `programs/` for strategic
+   programs.
+7. Check `PROJECT.md` for the project lifecycle and current roadmap.
 
-## Research Intelligence — The Selection Layer
+## Key Concepts
 
-Research Intelligence is the seventh layer, sitting above the departments. Its job is
-not to perform research but to determine **what research should be performed** through
-three pillars — **Opportunity**, **Priorities**, and **Strategy**. Results flow back into
-the selection layer each cycle, making Psychopathe a **closed-loop research organization**
-rather than a collection of interesting technologies.
-
-## Featured Units & Special Personnel
-
-- **[Agent Zero](https://github.com/agent0ai/agent-zero.git)** (`employees/agent_zero.md`)
-  — Central organic execution unit using OS terminal control, dynamic tool creation,
-  sub-agent spawning, and persistent learning loops.
-- **Lateral Paradigm Specialist** (`employees/wild_card_innovator.md`) — The
-  cross-departmental "out-of-the-box" strategist who resolves technical deadlocks by
-  re-framing constraints and altering execution angles.
+- **Research Intelligence** — decides what research should be performed and why
+  (`departments/00_research_intelligence/`).
+- **Experiment Engine** — experiments are the unit of work (`research/`).
+- **Failures as knowledge** — every failure is structured and retained
+  (`research/failures/`, `research/schemas/failure.schema.json`).
+- **Research Memory** — layered institutional memory ending in a research graph
+  (`memory/`).
+- **Independent evaluation** — never let "I succeeded" be the evaluation
+  (`evaluation/`).
+- **Reproducibility** — results reported as "reproduced 7/10 times"
+  (`evaluation/reproducibility.md`).
+- **Research Council** — multi-objective deliberation
+  (`governance/research_council.md`).
+- **Lateral Research Protocol** — the systematic twelve-move alternative-generation
+  method (`governance/lateral_research_protocol.md`).
+- **Resource governance** — autonomy bounded by priority and budget
+  (`governance/resource_policy.md`).
+- **Research Programs** — strategic coherence (`programs/`).
 
 ## Machine-Readable Manifest
 
-For tooling and automation, `config/company_manifest.json` provides a structured
-description of the division, its departments, and its personnel.
+`config/company_manifest.json` describes the whole system (company, layers, departments,
+roles, capabilities, projects, research protocols, experiments, memory, evaluation,
+resource policy, governance, and runtime adapters), making Psychopathe **portable
+infrastructure**.
 
 ## License
 

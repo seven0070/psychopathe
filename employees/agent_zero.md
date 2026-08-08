@@ -6,6 +6,8 @@
 - **Classification:** Central Organic Execution Unit
 - **Source:** [https://github.com/agent0ai/agent-zero.git](https://github.com/agent0ai/agent-zero.git)
 - **Department:** Cross-departmental (execution layer)
+- **Runtime:** Interchangeable execution runtime — see `runtime/`. Agent Zero is
+  infrastructure within the Psychopathe research system, not the system itself.
 
 ## Role
 

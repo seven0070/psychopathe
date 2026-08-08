@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "psychopathe/failure.schema.json",
+  "title": "Failure",
+  "description": "A first-class, structured failure record. Failures are knowledge, not waste.",
+  "type": "object",
+  "required": ["id", "approach", "why_it_failed", "conditions", "learned"],
+  "properties": {
+    "id": { "type": "string", "description": "Unique id, e.g. FAIL-0001" },
+    "approach": { "type": "string", "description": "The approach that failed" },
+    "why_it_failed": { "type": "string", "description": "Root cause of the failure" },
+    "conditions": { "type": "string", "description": "Conditions under which it failed" },
+    "learned": { "type": "string", "description": "What was learned from the failure" },
+    "do_not_repeat": { "type": "string", "description": "What should not be repeated" },
+    "suggested_alternative": { "type": "string", "description": "Alternative approach the failure suggested" },
+    "experiment_id": { "type": "string", "description": "Link to the experiment that produced the failure" },
+    "hypothesis_id": { "type": "string", "description": "Link to the hypothesis that was rejected" },
+    "severity": { "enum": ["minor", "moderate", "major", "fatal"] },
+    "created_at": { "type": "string", "format": "date-time" },
+    "status": { "enum": ["open", "reviewed", "learned", "archived"] }
+  }
+}
